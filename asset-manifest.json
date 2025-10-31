@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/RR-Property/static/css/main.8f2302c0.css",
-    "main.js": "/RR-Property/static/js/main.3d239cd7.js",
+    "main.js": "/RR-Property/static/js/main.e0c305c2.js",
     "static/js/453.e2c0d4b2.chunk.js": "/RR-Property/static/js/453.e2c0d4b2.chunk.js",
     "static/media/banner2.jpg": "/RR-Property/static/media/banner2.d4488ff40870b5cbcf91.jpg",
     "static/media/video.mp4": "/RR-Property/static/media/video.126efed12777bbe575cb.mp4",
@@ -64,11 +64,11 @@
     "static/media/noto-sans-greek-ext-400-normal.woff2": "/RR-Property/static/media/noto-sans-greek-ext-400-normal.cc048507994039b6463f.woff2",
     "index.html": "/RR-Property/index.html",
     "main.8f2302c0.css.map": "/RR-Property/static/css/main.8f2302c0.css.map",
-    "main.3d239cd7.js.map": "/RR-Property/static/js/main.3d239cd7.js.map",
+    "main.e0c305c2.js.map": "/RR-Property/static/js/main.e0c305c2.js.map",
     "453.e2c0d4b2.chunk.js.map": "/RR-Property/static/js/453.e2c0d4b2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8f2302c0.css",
-    "static/js/main.3d239cd7.js"
+    "static/js/main.e0c305c2.js"
   ]
 }
